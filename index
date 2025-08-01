@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendação de Filme</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Recomendação de Filme</h1>
+        <div class="movie-recommendation">
+            <img src="https://via.placeholder.com/300x450?text=Filme+Exemplo" alt="Foto do Filme" class="movie-poster">
+            <div class="movie-info">
+                <h2>Filme: A Viagem</h2>
+                <p><strong>Gênero:</strong> Aventura, Ficção Científica</p>
+                <p><strong>Ano:</strong> 2024</p>
+                <p><strong>Resumo:</strong> Um jovem e uma cientista viajam no tempo para evitar uma catástrofe global.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
